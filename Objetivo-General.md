@@ -1,0 +1,1 @@
+Diseñar e implementar un sistema web que permita a los estudiantes registrarse, reservar, consultar y cancelar salas de estudio, mientras los administradores gestionan salas, sanciones y reportes de uso de manera centralizada.
