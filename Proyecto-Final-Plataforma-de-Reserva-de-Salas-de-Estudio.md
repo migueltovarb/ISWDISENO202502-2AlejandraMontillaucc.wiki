@@ -1,5 +1,2 @@
-La Plataforma de Reserva de Salas de Estudio es un sistema web desarrollado para la biblioteca universitaria, cuyo objetivo principal es permitir a los estudiantes reservar salas de estudio por hora de forma rápida, segura y organizada.
-
-El sistema busca optimizar el uso de los espacios disponibles, evitando conflictos de horario y mejorando la gestión de las reservas mediante funciones de notificación y control de sanciones.
-
-Esta plataforma proporcionará tanto a los estudiantes como a los administradores una experiencia sencilla e intuitiva para gestionar las salas, visualizar su disponibilidad y garantizar un uso eficiente de los recursos.
+La Plataforma de Reserva de Salas de Estudio es un sistema diseñado para facilitar a los estudiantes el acceso organizado a los espacios de estudio disponibles en la biblioteca universitaria. Su objetivo principal es permitir que los usuarios reserven salas por hora de manera sencilla, gestionen sus reservas y reciban alertas importantes relacionadas con ellas.
+Además, el sistema integra controles esenciales como el bloqueo por sanciones y el envío de recordatorios, garantizando un uso adecuado y eficiente de los espacios. Esta plataforma busca optimizar la administración de las salas y mejorar la experiencia de los estudiantes al planificar su tiempo de estudio.
