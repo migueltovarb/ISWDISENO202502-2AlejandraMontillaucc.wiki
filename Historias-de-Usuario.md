@@ -1,1 +1,0 @@
-[HUU1](https://github.com/migueltovarb/ISWDISENO202502-2AlejandraMontillaucc/issues/1)
